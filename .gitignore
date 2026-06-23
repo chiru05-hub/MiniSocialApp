@@ -1,7 +1,9 @@
-backend/node_modules/
-frontend/node_modules/
-
-backend/.env
+node_modules/
 .env
-
-uploads/
+.env.local
+.env.production
+dist/
+build/
+*.log
+.DS_Store
+Thumbs.db
